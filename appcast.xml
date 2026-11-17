@@ -1,22 +1,24 @@
 <?xml version="1.0" standalone="yes"?>
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
-        <title>Batteries 3.1.4</title>
+        <title>Batteries 3.1.5</title>
         <item>
             <description><![CDATA[
-            <h2>Batteries v3.1.4</h2>
+            <h2>Batteries v3.1.5</h2>
                 <ul>
-                    <li>AirPods battery levels now come straight from macOS, so they stay accurate while the AirPods are in their closed case.</li>
-                    <li>Permission prompts for Bluetooth and local network access now say Batteries.</li>
+                    <li>The battery menu now matches Control Center: it shows Charging On Hold, Will Stop Charging at, Will be charged by, and your charge limit ("Charging to 85% Limit"), with a Charge to Full Now button when charging is held.</li>
+                    <li>Slow chargers, uninterruptible power supplies (UPS) and charge times over 10 hours are shown the way Control Center shows them.</li>
+                    <li>New option to show "Service Recommended" when macOS rates your battery's health as poor.</li>
+                    <li>On battery, the menu now shows the power source only, without a time estimate, like Control Center.</li>
                 </ul>
             ]]>
             </description>
-            <title>3.1.4</title>
-            <pubDate>Fri, 13 Nov 2026 09:26:59 +0000</pubDate>
-            <sparkle:version>3.1.4</sparkle:version>
-            <sparkle:shortVersionString>3.1.4</sparkle:shortVersionString>
+            <title>3.1.5</title>
+            <pubDate>Tue, 17 Nov 2026 12:13:42 +0000</pubDate>
+            <sparkle:version>3.1.5</sparkle:version>
+            <sparkle:shortVersionString>3.1.5</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>12.4</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/ronyfadel/BatteriesReleases/releases/download/v3.1.4/Batteries.dmg" length="9370403" type="application/octet-stream" sparkle:edSignature="p6y38WIVOrNbK21A29U8vKyadqssQnDVXapcG6arnzSmg4+0FZQ9qdus0lSS1rrV6G7S5IqUKXTTf/DtYB9ZDw=="/>
+            <enclosure url="https://github.com/ronyfadel/BatteriesReleases/releases/download/v3.1.5/Batteries.dmg" length="9412860" type="application/octet-stream" sparkle:edSignature="jqIxvw9fTRIVZ9IuNfRG0SMopNkaTLA5O5TwaJSIwD5tIj226lCG6JxekBT4bWd7trhvG/SU9easrj2IqXHICw=="/>
         </item>
     </channel>
 </rss>
