@@ -1,24 +1,25 @@
 <?xml version="1.0" standalone="yes"?>
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
-        <title>Batteries 3.1.5</title>
+        <title>Batteries 3.1.6</title>
         <item>
             <description><![CDATA[
-            <h2>Batteries v3.1.5</h2>
+            <h2>Batteries v3.1.6</h2>
                 <ul>
-                    <li>The battery menu now matches Control Center: it shows Charging On Hold, Will Stop Charging at, Will be charged by, and your charge limit ("Charging to 85% Limit"), with a Charge to Full Now button when charging is held.</li>
-                    <li>Slow chargers, uninterruptible power supplies (UPS) and charge times over 10 hours are shown the way Control Center shows them.</li>
-                    <li>New option to show "Service Recommended" when macOS rates your battery's health as poor.</li>
-                    <li>On battery, the menu now shows the power source only, without a time estimate, like Control Center.</li>
+                    <li>Logitech mice and keyboards connected through a USB receiver (Unifying, Bolt, Lightspeed) or by cable now show their battery level. Logi Options+ isn't needed.</li>
+                    <li>Low battery notifications no longer repeat for the same device, and AirPods shown as separate buds notify once per pair.</li>
+                    <li>Devices you hide stay hidden in the menu bar menu, including separate AirPods buds and their case.</li>
+                    <li>Bluetooth devices that are no longer around disappear from the list sooner.</li>
+                    <li>Fixed a possible hang while reading device information, and several smaller bugs.</li>
                 </ul>
             ]]>
             </description>
-            <title>3.1.5</title>
-            <pubDate>Tue, 17 Nov 2026 12:13:42 +0000</pubDate>
-            <sparkle:version>3.1.5</sparkle:version>
-            <sparkle:shortVersionString>3.1.5</sparkle:shortVersionString>
+            <title>3.1.6</title>
+            <pubDate>Mon, 30 Nov 2026 21:29:06 +0000</pubDate>
+            <sparkle:version>3.1.6</sparkle:version>
+            <sparkle:shortVersionString>3.1.6</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>12.4</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/ronyfadel/BatteriesReleases/releases/download/v3.1.5/Batteries.dmg" length="9412860" type="application/octet-stream" sparkle:edSignature="jqIxvw9fTRIVZ9IuNfRG0SMopNkaTLA5O5TwaJSIwD5tIj226lCG6JxekBT4bWd7trhvG/SU9easrj2IqXHICw=="/>
+            <enclosure url="https://github.com/ronyfadel/BatteriesReleases/releases/download/v3.1.6/Batteries.dmg" length="8740693" type="application/octet-stream" sparkle:edSignature="5aHS+BFW94eFcls8SCQ0ZckyXg4OYaG+kI3ZD7xt01ViVYSOeR1/wzw2IxwU68SJLXTu8sJCIx/LhhXZCzDhAg=="/>
         </item>
     </channel>
 </rss>
