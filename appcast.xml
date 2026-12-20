@@ -1,28 +1,23 @@
 <?xml version="1.0" standalone="yes"?>
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
-        <title>Batteries 3.1.8</title>
+        <title>Batteries 3.1.9</title>
         <item>
             <description><![CDATA[
-            <h2>Batteries v3.1.8</h2>
+            <h2>Batteries v3.1.9</h2>
                 <ul>
-                    <li>Razer wireless mice and keyboards now show their battery level. The Razer BlackShark V2 Pro headset can be turned on in Settings › Advanced.</li>
-                    <li>Newer AirPods and Beats have their own icons: AirPods 4 and 5, AirPods Pro 3, AirPods Max 2, Powerbeats Pro 2 and Powerbeats Fit.</li>
-                    <li>Choose what the menu bar shows: this Mac, the device with the lowest battery, or one device you pick.</li>
-                    <li>Drag devices in Settings to set their order in the menu and the widget.</li>
-                    <li>The small widget can show 4, 6 or 8 devices, picked in Edit Widget.</li>
-                    <li>Batteries no longer opens its window at login, only its menu bar item.</li>
-                    <li>"Send Diagnostics…" in Settings › General sends us a report when something isn't working.</li>
-                    <li>A change made in Settings › Notifications could be undone a moment later. Fixed.</li>
+                    <li>iPhones and iPads show up over Wi-Fi again on macOS 27: Batteries now asks for Local Network access. If it doesn't appear, turn on Batteries in System Settings › Privacy &amp; Security › Local Network.</li>
+                    <li>Settings fit their content in every language: no more cut-off labels or hidden tabs, and device names in Notifications are no longer shortened.</li>
+                    <li>"Send Diagnostics…" now tells us when Local Network access is turned off.</li>
                 </ul>
             ]]>
             </description>
-            <title>3.1.8</title>
-            <pubDate>Tue, 15 Dec 2026 15:56:52 +0000</pubDate>
-            <sparkle:version>3.1.8</sparkle:version>
-            <sparkle:shortVersionString>3.1.8</sparkle:shortVersionString>
+            <title>3.1.9</title>
+            <pubDate>Sun, 20 Dec 2026 17:12:30 +0000</pubDate>
+            <sparkle:version>3.1.9</sparkle:version>
+            <sparkle:shortVersionString>3.1.9</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>12.4</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/ronyfadel/BatteriesReleases/releases/download/v3.1.8/Batteries.dmg" length="9056859" type="application/octet-stream" sparkle:edSignature="bsVTjYCTR9QXUnPmqyNZTD2WbJQeJEyAGaDtfDlnfR6lTiZbCYd3qo8/yK5jChPDfNzDbrxsfoQahLPgdpwaAw=="/>
+            <enclosure url="https://github.com/ronyfadel/BatteriesReleases/releases/download/v3.1.9/Batteries.dmg" length="9081618" type="application/octet-stream" sparkle:edSignature="X5kTivU+wF0lGByhahvelSY8QexycPcdqWofKezXTCS8f3Ht1J48VNPNKzqpOyUqXkx2PmliGuB0Jo+PLEQtCQ=="/>
         </item>
     </channel>
 </rss>
